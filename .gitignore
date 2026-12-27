@@ -39,12 +39,6 @@ cam2.avi
 low_light1.mp4
 low_light2.mp4
 
-# =========================
-# Generated Output Images
-# =========================
-confusion_matrix.png
-performance_metrics.png
-metrics.png
 
 # =========================
 # Logs
